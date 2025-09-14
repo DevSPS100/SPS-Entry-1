@@ -1,0 +1,292 @@
+body{
+  background: linear-gradient(#ed213a, #93291e);
+}
+
+.name{
+  font-family: Roboto;
+  font-weight: bolder;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-bottom: 30px;
+  font-size: 40px;
+  text-align: center;
+  color: #fdc380;
+}
+
+.container{
+  display: inline-block;
+}
+
+.aang{
+  width: 250px;
+  height:250px;
+  border-radius: 30px;
+}
+
+.aang1{
+  box-shadow: 8px 15px 30px #fdc380;
+  margin-left: 10px;
+  display: inline-block;
+  padding: 9px;
+  margin-right: 50px;
+  height: 400px;
+  vertical-align: top;
+  background-color: #93291e;
+  border-radius: 30px;
+}
+
+.aang2{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.aang3{
+  border: none;
+  margin-top: 10px;
+  width: 19px;
+  height: 19px;
+  border-radius: 100%;
+  margin-bottom: 19px;
+  vertical-align: top;
+  display: inline-block;
+
+}
+
+.first{
+  font-family: Roboto;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.aang4{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgba(224, 220, 216, 0.842);
+}
+
+
+.po2{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.po3{
+  border: none;
+  margin-top: 10px;
+  width: 19px;
+  height: 19px;
+  border-radius: 100%;
+  margin-bottom: 19px;
+  vertical-align: top;
+  display: inline-block;
+
+}
+
+.first{
+  font-family: Roboto;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.po4{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgba(224, 220, 216, 0.842);
+}
+
+.dragon{
+  width: 250px;
+  height:250px;
+}
+
+
+.byakuya2{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.byakuya3{
+  border: none;
+  margin-top: 10px;
+  width: 19px;
+  height: 19px;
+  border-radius: 100%;
+  margin-bottom: 19px;
+  vertical-align: top;
+  display: inline-block;
+
+}
+
+.first{
+  font-family: Roboto;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.byakuya4{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgba(224, 220, 216, 0.842);
+}
+
+.itachi2{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.itachi3{
+  border: none;
+  margin-top: 10px;
+  width: 19px;
+  height: 19px;
+  border-radius: 100%;
+  margin-bottom: 19px;
+  vertical-align: top;
+  display: inline-block;
+
+}
+
+.first{
+  font-family: Roboto;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.itachi4{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgba(224, 220, 216, 0.842);
+}
+
+.po2:active{
+  color: #ffffff;
+  background-color: green;
+}
+
+.aang2:active{
+  color: #ffffff;
+  background-color: green;
+}
+
+.byakuya2:active{
+  color: #ffffff;
+  background-color: green;
+}
+
+.itachi2:active{
+  color: #ffffff;
+  background-color: green;
+}
+
+.aang22{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.byakuya22{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.itachi22{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.po22{
+  border: none;
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 100px;
+  color: white;
+  font-family: Roboto, Arial;
+  padding: 8px;
+  background-color: rgb(56, 56, 252);
+  font-weight: 800;
+  border-radius: 30px;
+}
+
+.po22:active{
+  color: #ffffff;
+  background-color: #d31027;
+}
+
+.aang22:active{
+  color: #ffffff;
+  background-color: #d31027;
+}
+
+.byakuya22:active{
+  color: #ffffff;
+  background-color: #d31027;
+}
+
+.itachi22:active{
+  color: #ffffff;
+  background-color: #d31027;
+}
